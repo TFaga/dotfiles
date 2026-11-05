@@ -24,4 +24,4 @@ alias config "/usr/bin/git --git-dir=$HOME/.local/share/dotfiles/ --work-tree=$H
 fish_add_path $HOME/.local/bin
 
 # Libvirt
-set --global --export LIBVIRT_HOST labnode-01
+set --global --export LIBVIRT_HOST nas
