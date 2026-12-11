@@ -6,10 +6,10 @@ brew "mise"
 brew "mas"
 # GitHub command-line tool
 brew "gh"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
 # Non-interactive SSH password auth
 brew "sshpass"
+# AI coding agent, built for the terminal
+brew "opencode"
 
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -17,8 +17,8 @@ cask "ghostty"
 cask "keka"
 # Web browser focusing on privacy
 cask "brave-browser"
-# Open-source code editor
-cask "visual-studio-code"
+# Multiplayer code editor
+cask "zed"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
 
